@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://janosik-polski-sklep-waalwijk.krasnovaanastasiia.workers.dev/sitemap.xml
